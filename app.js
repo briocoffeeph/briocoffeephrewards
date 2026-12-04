@@ -73,10 +73,10 @@ function render() {
   document.getElementById("points").textContent=Number(customer.points||0).toFixed(1);
   document.getElementById("drinks").textContent=customer.totalDrinks||0;
   document.getElementById("orders").textContent=customer.totalOrders||0;
-  const pct=Math.min(100,(Number(customer.points||0)/40)*100);
+  const pct=Math.min(100,(Number(customer.points||0)/99)*100);
   document.getElementById("progressBar").style.width=pct+"%";
-  document.getElementById("progressText").textContent=Number(customer.points||0).toFixed(1)+" / 40.0";
-  if(Number(customer.points||0)>=40) show("rewardBanner"); else hide("rewardBanner");
+  document.getElementById("progressText").textContent=Number(customer.points||0).toFixed(1)+" / 99.0";
+  if(Number(customer.points||0)>=99) show("rewardBanner"); else hide("rewardBanner");
 }
 
 function startPolling() {
